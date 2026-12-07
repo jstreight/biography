@@ -110,10 +110,10 @@ header{
     width:50%;
     height:55vw;
     display:none;
-    right:10vw;
+    right:20vw;
     border-radius:2vw;
     a{
-        margin:2vw;
+        margin:4vw;
         font-family: var(--main-font);
         color:var(--primary-color);
         text-decoration: none;
@@ -202,9 +202,13 @@ td{
     text-align:center ;
 }
 
+/* -------------------------- PROJECTS----------------------------- */
 
+.map-img{
+    width:100%;
+}
 
-/* ------------------------------------ FOOTER -------------------------------------- */
+/* -------------------------- FOOTER ------------------------------ */
 footer{
     position: relative;
     width:100%;
