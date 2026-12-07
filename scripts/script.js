@@ -10,3 +10,6 @@ function displayMenu(){
         gsap.to('.mobile-nav',{ height: 'fit-content', opacity: 1, visibility: 'visible', display: 'block', y:20, duration:2})
     }
 }
+
+
+
