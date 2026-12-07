@@ -161,6 +161,15 @@ button{
     border-radius: 5vw;
 }
 
+.spotify{
+    body{
+         height: 30vh;
+    }
+   
+}
+.map{
+    height:50vh
+}
 /* ------------------------------ EDUCATION-------------------------------- */
 
 table,
