@@ -1,3 +1,8 @@
+//----------------------------------------------
+// AUTHOR: Jesse Streight
+//----------------------------------------------
+
+// INITIALIZE MOBILE NAVIGATION
 var navigation = document.getElementById('mobile-nav');
 
 function displayMenu(){

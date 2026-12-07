@@ -1,9 +1,17 @@
-/* CREATED BY JESSE STREIGHT */
+
+/* -------------------------------------------------------------------------- */
+/* AUTHOR: Jesse Streight
+DEPENDENCIES: scripts.js, style.css, images, */
+/* -------------------------------------------------------------------------- */
+
+
+/* ----------------------------- BASE SETTINGS-------------------------------- */
 *{
     margin:0;
     padding:0;
 }
 
+/* ----------------------------- ROOT STYLES-------------------------------- */
 :root{
     --primary-color: #f5f2f2;
     --primary-color-opacity:#0000007c;
@@ -20,22 +28,6 @@
     width:100%;
     height:100%;
     z-index: -1;
-
-}
-.image-wrapper{
-    background: #00000061;
-    border-radius: 5vw;
-    width:fit-content;
-    margin: 0 auto;
-    padding:2vw;
-}
-
-.profile-img{
-    display: block;
-    width:50vw;
-    height:50vw;
-    margin:0 auto;
-    border-radius: 5vw;
 }
 
 section{
@@ -45,12 +37,14 @@ section{
     margin: 2vw auto;
     padding:2vw;
 }
+
 h1{
     text-align: center;
     font-family: var(--main-font);
     padding:2vw;
     color: var(--primary-color);
 }
+
 h2{
     text-align: center;
     font-family: var(--main-font);
@@ -58,56 +52,30 @@ h2{
     padding:2vw;
 }
 
-table,
-ul,
-p{
-    font-size: 1vw;
-    font-family: var(--secondary-font);
-    color: var(--primary-color);
-    padding: 4vw;
-}
-
-table{
-    background: #02ccfe;
-    display: block;
-    margin: 2vw auto;
-    border-radius: 2vw;
-}
-
-table,
-tbody{
-    width:100%;
-    padding:1vw;
-}
-td,th{
-    width:10vw;
-}
-td{
-    text-align:center ;
-}
 iframe{
     justify-content: center;
     width: 100%;
     height:50vw;
     border-radius: 2vw;
 }
+
+/* ----------------------- HEADER & NAVIGATION ------------------------ */
 header{
     margin:0;
     padding: 0;
     position: relative;
-    height:5vw;
+    height:fit-content;
 }
 
 .menu-btn{
+    padding:2vw;
     border: none;
     background: none;
     position: relative;
     height:10vw;
     width:10vw;
     display:none;
-    right:0;
-    top:0;
-    margin:2vw;
+    margin:0 80%;
     z-index: 2;
 }
 
@@ -128,9 +96,11 @@ header{
     }
 }
 
+
+/* MOBILE NAVIGATION */
 .mobile-nav-icon{
-    height:5vw;
-    width:5vw;
+    height:fit-content;
+    width:fit-content;
 }
 
 .mobile-nav{
@@ -172,6 +142,60 @@ button{
     }
 }
 
+
+/* ----------------------------- BIOGRAPHY-------------------------------- */
+
+.image-wrapper{
+    background: #00000061;
+    border-radius: 5vw;
+    width:fit-content;
+    margin: 0 auto;
+    padding:2vw;
+}
+
+.profile-img{
+    display: block;
+    width:50vw;
+    height:50vw;
+    margin:0 auto;
+    border-radius: 5vw;
+}
+
+/* ------------------------------ EDUCATION-------------------------------- */
+
+table,
+ul,
+p{
+    font-size: 1vw;
+    font-family: var(--secondary-font);
+    color: var(--primary-color);
+    padding: 4vw;
+}
+
+table{
+    background: #02ccfe;
+    display: block;
+    margin: 2vw auto;
+    border-radius: 2vw;
+}
+
+table,
+tbody{
+    width:100%;
+    padding:1vw;
+}
+
+td,th{
+    width:10vw;
+}
+
+td{
+    text-align:center ;
+}
+
+
+
+/* ------------------------------------ FOOTER -------------------------------------- */
 footer{
     position: relative;
     width:100%;
@@ -181,7 +205,7 @@ footer{
 }
 
 
-/* SCREENS */
+/* ----------------------------- SCREEN SETTINGS ----------------------------------- */
 @media screen and (max-width:1000px){
     p,ul{
         font-size: 3vw;
